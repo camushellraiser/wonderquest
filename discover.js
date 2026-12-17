@@ -1,0 +1,72 @@
+const DISCOVER = {
+math:[
+['Decenas|Tens','Diez unidades forman una decena. 34 tiene tres decenas y cuatro unidades.|Ten ones make one ten. 34 has three tens and four ones.','🔢'],
+['Mitades|Halves','Una mitad es una de dos partes iguales. Dos mitades forman un entero.|A half is one of two equal parts. Two halves make a whole.','🍕'],
+['Monedas|Coins','Puedes sumar el valor de las monedas para saber cuánto dinero tienes.|Add the values of coins to find how much money you have.','🪙'],
+['El reloj|The clock','Una hora tiene 60 minutos. La manecilla corta indica la hora.|An hour has 60 minutes. The short hand shows the hour.','🕒'],
+['Simetría|Symmetry','Una figura tiene simetría de espejo si sus dos mitades coinciden al doblarla.|A shape has mirror symmetry if its halves match when folded.','🦋'],
+['Multiplicar|Multiplication','Tres grupos de cuatro objetos contienen doce objetos: 3 × 4 = 12.|Three groups of four objects contain twelve objects: 3 × 4 = 12.','🧮']],
+science:[
+['Día y noche|Day and night','La Tierra gira cada 24 horas aproximadamente. La parte iluminada por el Sol tiene día.|Earth spins about every 24 hours. The side lit by the Sun has daytime.','🌍'],
+['Saturno|Saturn','Sus anillos contienen incontables fragmentos de hielo y roca.|Its rings contain countless pieces of ice and rock.','🪐'],
+['El corazón|The heart','El corazón bombea sangre que lleva oxígeno a tu cuerpo.|The heart pumps blood that carries oxygen around your body.','❤️'],
+['Dinosaurios|Dinosaurs','Los fósiles nos ayudan a conocer animales que vivieron hace millones de años. Las aves son dinosaurios actuales.|Fossils help us learn about animals from millions of years ago. Birds are living dinosaurs.','🦖'],
+['Ballena azul|Blue whale','Es el animal más grande conocido. Respira aire y alimenta a sus crías con leche.|It is the largest known animal. It breathes air and feeds its young milk.','🐋'],
+['Estación espacial|Space station','Los astronautas flotan porque la estación y ellos caen juntos alrededor de la Tierra.|Astronauts float because they and the station fall together around Earth.','🛰️']],
+spanish:[
+['Una aventura|An adventure','Ana encontró una semilla. La plantó y la cuidó. Semanas después apareció una flor. Una historia tiene inicio, desarrollo y final.|Ana found a seed, planted it and cared for it. Weeks later a flower appeared. A story has a beginning, middle and end.','📖'],
+['Sustantivos|Nouns','Los sustantivos nombran personas, animales, lugares y cosas: niña, gato, parque, libro.|Nouns name people, animals, places and things: girl, cat, park, book.','📚'],
+['Verbos|Verbs','Correr, leer y saltar son verbos que expresan acciones.|Run, read and jump are verbs that express actions.','🏃'],
+['Adjetivos|Adjectives','En “pelota roja”, roja describe la pelota. Es un adjetivo.|In “red ball”, red describes the ball. It is an adjective.','🔴'],
+['Sílabas|Syllables','Mariposa tiene cuatro sílabas: ma-ri-po-sa.|The Spanish word mariposa has four syllables: ma-ri-po-sa.','🦋'],
+['Diálogos|Dialogue','Un diálogo muestra lo que dicen los personajes. Puedes leer cada voz de forma diferente.|Dialogue shows what characters say. You can read each voice differently.','💬']],
+english:[
+['Animals|Animals','Cat significa gato, dog significa perro y bird significa ave.|A cat meows, a dog barks and a bird has feathers.','🐈'],
+['Greetings|Greetings','Hello significa hola. Good morning significa buenos días.|Say hello when you meet someone and good morning early in the day.','👋'],
+['Colors|Colors','Red es rojo, blue es azul y yellow es amarillo.|Red, blue and yellow are color words.','🎨'],
+['Actions|Actions','Jump significa saltar, run correr y swim nadar.|Jump, run and swim describe ways to move.','🏊'],
+['Weather|Weather','Sunny significa soleado y rainy significa lluvioso.|Sunny days have sunshine; rainy days have rain.','☀️'],
+['A tiny story|A tiny story','The little fox found a friend: el pequeño zorro encontró un amigo.|The little fox found a friend. They played under a tree.','🦊']],
+geo:[
+['Continentes|Continents','En el modelo de siete continentes están África, Asia, Europa, Oceanía, Antártida y las dos Américas.|The seven-continent model includes Africa, Asia, Europe, Australia/Oceania, Antarctica and the two Americas.','🌍'],
+['México|Mexico','México está en América del Norte y su capital es Ciudad de México.|Mexico is in North America and its capital is Mexico City.','🇲🇽'],
+['Portugal|Portugal','Portugal está en Europa. Lisboa es su capital.|Portugal is in Europe. Lisbon is its capital.','🇵🇹'],
+['Japón|Japan','Japón es un país formado por islas en el océano Pacífico.|Japan is an island country in the Pacific Ocean.','🇯🇵'],
+['Egipto|Egypt','Las pirámides de Guiza fueron construidas hace miles de años cerca del Nilo.|The pyramids of Giza were built thousands of years ago near the Nile.','🏛️'],
+['Océanos|Oceans','El Pacífico es el océano más grande del planeta.|The Pacific is the largest ocean on Earth.','🌊']],
+lab:[
+['Mezclas|Mixtures','Al mezclar pinturas azul y amarilla suele aparecer verde.|Mixing blue and yellow paint often produces green.','🎨'],
+['Flotación|Floating','Un objeto flota si el empuje del agua equilibra su peso.|An object floats when the upward force of water balances its weight.','🚢'],
+['Imanes|Magnets','Los imanes atraen materiales como el hierro, pero no todos los metales.|Magnets attract materials such as iron, but not all metals.','🧲'],
+['Evaporación|Evaporation','El agua líquida puede convertirse en vapor incluso sin hervir.|Liquid water can become vapor even without boiling.','💧'],
+['Sombras|Shadows','Una sombra aparece cuando un objeto bloquea la luz.|A shadow appears when an object blocks light.','🔦'],
+['Sonido|Sound','El sonido se produce por vibraciones que viajan por materiales como el aire.|Sound comes from vibrations traveling through materials such as air.','🎵']],
+garden:[
+['Semillas|Seeds','Una semilla contiene una planta diminuta y reservas para comenzar a crecer.|A seed contains a tiny plant and supplies to start growing.','🌱'],
+['Raíces|Roots','Las raíces sujetan la planta y absorben agua y minerales.|Roots anchor plants and absorb water and minerals.','🌿'],
+['Fotosíntesis|Photosynthesis','Las plantas usan luz, agua y dióxido de carbono para fabricar azúcares.|Plants use light, water and carbon dioxide to make sugars.','☀️'],
+['Polen|Pollen','Las abejas pueden llevar polen de una flor a otra.|Bees can carry pollen from one flower to another.','🐝'],
+['Composta|Compost','Los restos vegetales pueden descomponerse y enriquecer el suelo.|Plant scraps can decompose and enrich soil.','🍂'],
+['Frutos|Fruits','Muchos frutos protegen semillas y ayudan a dispersarlas.|Many fruits protect seeds and help spread them.','🍎']],
+civics:[
+['Empatía|Empathy','Escuchar a alguien triste y acompañarlo puede ayudarle a sentirse mejor.|Listening to someone who is sad and staying with them can help.','🤝'],
+['Turnos|Taking turns','Compartir turnos permite que todos participen en un juego.|Taking turns lets everyone join a game.','🎲'],
+['Derechos|Rights','Todos los niños tienen derecho a aprender, jugar y recibir protección.|All children have the right to learn, play and be protected.','🛡️'],
+['Acuerdos|Agreements','Un acuerdo ayuda a convivir cuando todos conocen las reglas.|An agreement helps people get along when everyone knows the rules.','📝'],
+['Comunidad|Community','Bibliotecas, parques y escuelas son espacios que podemos cuidar juntos.|Libraries, parks and schools are places we can care for together.','🏫'],
+['Diferencias|Differences','Las personas pueden tener gustos y costumbres distintos y merecen respeto.|People can have different tastes and customs and deserve respect.','🌈']],
+logic:[
+['Patrones|Patterns','Rojo, azul, rojo, azul es un patrón que se repite.|Red, blue, red, blue is a repeating pattern.','🔵'],
+['Clasificar|Sorting','Puedes agrupar objetos por color, forma o tamaño.|You can group objects by color, shape or size.','🔷'],
+['Secuencias|Sequences','2, 4, 6, 8 aumenta de dos en dos.|2, 4, 6, 8 increases by two each time.','🔢'],
+['Pistas|Clues','Un detective reúne pistas antes de decidir qué ocurrió.|A detective gathers clues before deciding what happened.','🔎'],
+['Laberintos|Mazes','Puedes explorar caminos y regresar si encuentras un callejón sin salida.|Explore paths and go back when you reach a dead end.','🧭'],
+['Algoritmos|Algorithms','Una receta es una lista ordenada de pasos, como un algoritmo.|A recipe is an ordered list of steps, like an algorithm.','🧩']],
+football:[
+['Cristiano Ronaldo|Cristiano Ronaldo','Nació en Madeira, Portugal, en 1985. Jugó en Sporting, Manchester United y Real Madrid, entre otros clubes. Su entrenamiento y salto son famosos.|Born in Madeira, Portugal, in 1985, he played for Sporting, Manchester United and Real Madrid, among other clubs. His training and jumping are famous.','🇵🇹'],
+['Lamine Yamal|Lamine Yamal','Nació en España en 2007. Debutó en la liga española a los 15 años y ganó la Eurocopa 2024 con España.|Born in Spain in 2007, he debuted in the Spanish league at 15 and won Euro 2024 with Spain.','🇪🇸'],
+['Erling Haaland|Erling Haaland','Nació en Leeds en 2000 y representa a Noruega. Es conocido por su velocidad y capacidad goleadora.|Born in Leeds in 2000, he represents Norway and is known for speed and scoring.','🇳🇴'],
+['Posiciones|Positions','El portero protege la meta, los defensas protegen su zona, los medios conectan el juego y los delanteros buscan goles.|Goalkeepers protect the goal, defenders protect their area, midfielders connect play and forwards seek goals.','⚽'],
+['El Mundial|The World Cup','El primer Mundial masculino se celebró en Uruguay en 1930. Uruguay ganó el torneo.|The first male World Cup took place in Uruguay in 1930. Uruguay won the tournament.','🏆'],
+['Juego limpio|Fair play','Respetar al rival y al árbitro es parte del fútbol, incluso cuando pierdes.|Respecting opponents and referees is part of football, even when you lose.','🤝']]
+};
